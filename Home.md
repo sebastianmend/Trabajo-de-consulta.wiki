@@ -3,4 +3,5 @@ Método de integración para calcular integrales definidas donde se conectan gru
 ![image](https://github.com/sebastianmend/Trabajo-de-consulta/assets/130588370/4972df0d-9e86-4c6e-9287-5ddefce7ffae)
 En donde:
 
-![image](https://github.com/sebastianmend/Trabajo-de-consulta/assets/130588370/88e6f194-75aa-4211-af59-939bc89b4f12)
+![image](https://github.com/sebastianmend/Trabajo-de-consulta/assets/130588370/a8ad6231-d70b-4e2b-b34e-2d59a4e6dbd9)
+
