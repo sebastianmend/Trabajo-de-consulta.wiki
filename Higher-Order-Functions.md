@@ -159,9 +159,9 @@ $$
 
 ```scala
 
-val b = 2 //Limites
-val a = 0
-def f(x: Double): Double = 3* math.pow(x,2) //Funcion a integrar
+val b = 1 //Limites
+val a = -1
+def f(x: Double): Double = x + (2 * Math.pow(x,2)) - (Math.pow(x,3)) + (5 * Math.pow(x,4)) //Funcion a integrar
 def integracion(a: Double, b: Double, f: Double => Double): Double = {
   val h = (a + b) / 2 //definimos h
   val result = (b - a) * (f(a) + 4 * f(h) + f(b)) / 6 //calculamos de acuerdo a la fórmula
@@ -170,8 +170,106 @@ def integracion(a: Double, b: Double, f: Double => Double): Double = {
 integracion(a,b,f) //enviamos los parámetros necesarios
 
 def margenError(valorEsperado: Double,valorObtenido :Double): Double = Math.abs(valorEsperado-valorObtenido)
-margenError(8, integracion(a,b,f)) //calculamos el margen de error
+margenError(3.333, integracion(a,b,f)) //calculamos el margen de error
 ```
+
+*  **Ejercicio 4:**
+
+$$
+\int_{1}^{2} (2 * x + 1)/(x^2 + x) dx ≅ 1.09861$$
+
+```scala
+
+val b = 2 //Limites
+val a = 1
+def f(x: Double): Double = (2 * x + 1)/(Math.pow(x,2) + x) //Funcion a integrar
+def integracion(a: Double, b: Double, f: Double => Double): Double = {
+  val h = (a + b) / 2 //definimos h
+  val result = (b - a) * (f(a) + 4 * f(h) + f(b)) / 6 //calculamos de acuerdo a la fórmula
+  result
+}
+integracion(a,b,f) //enviamos los parámetros necesarios
+
+def margenError(valorEsperado: Double,valorObtenido :Double): Double = Math.abs(valorEsperado-valorObtenido)
+margenError(1.09861, integracion(a,b,f)) //calculamos el margen de error
+
+```
+
+*  **Ejercicio 5:**
+
+$$
+\int_{0}^{1} e^x dx ≅ 1.71828$$
+
+```scala
+
+val b = 1 //Limites
+val a = 0
+def f(x: Double): Double =  Math.pow(2.71828,x) //Funcion a integrar
+def integracion(a: Double, b: Double, f: Double => Double): Double = {
+  val h = (a + b) / 2 //definimos h
+  val result = (b - a) * (f(a) + 4 * f(h) + f(b)) / 6 //calculamos de acuerdo a la fórmula
+  result
+}
+integracion(a,b,f) //enviamos los parámetros necesarios
+
+def margenError(valorEsperado: Double,valorObtenido :Double): Double = Math.abs(valorEsperado-valorObtenido)
+margenError(1.71828, integracion(a,b,f)) //calculamos el margen de error
+
+```
+
+*  **Ejercicio 6:**
+
+$$
+\int_{0}^{1} (1)/sqrt(x-1) dx ≅ 0.828427$$
+
+```scala
+
+val b = 3 //Limites
+val a = 2
+def f(x: Double): Double =   1/sqrt(x-1) //Funcion a integrar
+def integracion(a: Double, b: Double, f: Double => Double): Double = {
+  val h = (a + b) / 2 //definimos h
+  val result = (b - a) * (f(a) + 4 * f(h) + f(b)) / 6 //calculamos de acuerdo a la fórmula
+  result
+}
+integracion(a,b,f) //enviamos los parámetros necesarios
+
+def margenError(valorEsperado: Double,valorObtenido :Double): Double = Math.abs(valorEsperado-valorObtenido)
+margenError(0.828427, integracion(a,b,f)) //calculamos el margen de error
+
+```
+
+*  **Ejercicio 7:**
+
+$$
+\int_{0}^{1} (1)/(1 + x^2) dx ≅ 0.785398$$
+
+```scala
+
+val b = 1 //Limites
+val a = 0
+def f(x: Double): Double =  1/(1 + Math.pow(x,2)) //Funcion a integrar
+def integracion(a: Double, b: Double, f: Double => Double): Double = {
+  val h = (a + b) / 2 //definimos h
+  val result = (b - a) * (f(a) + 4 * f(h) + f(b)) / 6 //calculamos de acuerdo a la fórmula
+  result
+}
+integracion(a,b,f) //enviamos los parámetros necesarios
+
+def margenError(valorEsperado: Double,valorObtenido :Double): Double = Math.abs(valorEsperado-valorObtenido)
+margenError(0.785398, integracion(a,b,f)) //calculamos el margen de error
+
+```
+
+ **Bibliografía:**
+* http://www3.fi.mdp.edu.ar/metodos/apuntes/simpson.pdf
+* http://blog.espol.edu.ec/analisisnumerico/regla-de-simpson-1-3/
+* https://www.freecodecamp.org/espanol/news/la-regla-de-simpson-la-formula-y-como-funciona/#:~:text=La%20Regla%20de%201%2F3,cuadr%C3%A1tico%20es%20P(x)%20.&text=Como%20puedes%20ver%2C%20hay%20un,de%201%2F3%20de%20Simpson.
+
+
+
+
+
 
 
 
