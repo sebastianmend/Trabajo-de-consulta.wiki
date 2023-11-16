@@ -20,6 +20,7 @@ integracion creada en el paso 1.
 $$
 \int_{a}^{b} f(x) dx ≅ (b − a) \frac{(a) + 4f(x̄) + f(b)}{6}
 $$
+
 En donde:
 
 $$ 
