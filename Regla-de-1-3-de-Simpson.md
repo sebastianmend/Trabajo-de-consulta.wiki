@@ -123,10 +123,10 @@ def integracion(a: Double, b: Double, f: Double => Double): Double = {
   val result = (b - a) * (f(a) + 4 * f(h) + f(b)) / 6 //calculamos de acuerdo a la fórmula
   result
 }
-integracion(a,b,f) //enviamos los parámetros necesarios
+integracion(a,b,f) //enviamos los parámetros necesarios nos devuelve 7.333333333333333
 
   def margenError(valorEsperado: Double,valorObtenido :Double): Double = Math.abs(valorEsperado-valorObtenido)
-  margenError(7.33, integracion(a,b,f)) //calculamos el margen de error
+  margenError(7.33, integracion(a,b,f)) //calculamos el margen de error // devuelve 0.0033333333333329662
 
 ```
 
@@ -146,10 +146,10 @@ def integracion(a: Double, b: Double, f: Double => Double): Double = {
   val result = (b - a) * (f(a) + 4 * f(h) + f(b)) / 6 //calculamos de acuerdo a la fórmula
   result
 }
-integracion(a,b,f) //enviamos los parámetros necesarios
+integracion(a,b,f) //enviamos los parámetros necesarios devuelve 8.0
 
 def margenError(valorEsperado: Double,valorObtenido :Double): Double = Math.abs(valorEsperado-valorObtenido)
-margenError(8, integracion(a,b,f)) //calculamos el margen de error
+margenError(8, integracion(a,b,f)) //calculamos el margen de error y nos devuelve 0.0
 ```
 
 *  **Ejercicio 3:**
@@ -167,10 +167,10 @@ def integracion(a: Double, b: Double, f: Double => Double): Double = {
   val result = (b - a) * (f(a) + 4 * f(h) + f(b)) / 6 //calculamos de acuerdo a la fórmula
   result
 }
-integracion(a,b,f) //enviamos los parámetros necesarios
+integracion(a,b,f) //enviamos los parámetros necesarios y nos devuelve 4.666666666666667
 
 def margenError(valorEsperado: Double,valorObtenido :Double): Double = Math.abs(valorEsperado-valorObtenido)
-margenError(3.333, integracion(a,b,f)) //calculamos el margen de error
+margenError(3.333, integracion(a,b,f)) //calculamos el margen de error y nos devuelve 1.3336666666666668
 ```
 
 *  **Ejercicio 4:**
@@ -188,10 +188,10 @@ def integracion(a: Double, b: Double, f: Double => Double): Double = {
   val result = (b - a) * (f(a) + 4 * f(h) + f(b)) / 6 //calculamos de acuerdo a la fórmula
   result
 }
-integracion(a,b,f) //enviamos los parámetros necesarios
+integracion(a,b,f) //enviamos los parámetros necesarios y nos devuelve 1.0999999999999999
 
 def margenError(valorEsperado: Double,valorObtenido :Double): Double = Math.abs(valorEsperado-valorObtenido)
-margenError(1.09861, integracion(a,b,f)) //calculamos el margen de error
+margenError(1.09861, integracion(a,b,f)) //calculamos el margen de error y nos devuelve 0.0013899999999997803
 
 ```
 
@@ -210,10 +210,10 @@ def integracion(a: Double, b: Double, f: Double => Double): Double = {
   val result = (b - a) * (f(a) + 4 * f(h) + f(b)) / 6 //calculamos de acuerdo a la fórmula
   result
 }
-integracion(a,b,f) //enviamos los parámetros necesarios
+integracion(a,b,f) //enviamos los parámetros necesarios y nos devuelve 1.7188604774611995
 
 def margenError(valorEsperado: Double,valorObtenido :Double): Double = Math.abs(valorEsperado-valorObtenido)
-margenError(1.71828, integracion(a,b,f)) //calculamos el margen de error
+margenError(1.71828, integracion(a,b,f)) //calculamos el margen de error y nos devuelve 5.804774611994912E-4
 
 ```
 
@@ -232,10 +232,10 @@ def integracion(a: Double, b: Double, f: Double => Double): Double = {
   val result = (b - a) * (f(a) + 4 * f(h) + f(b)) / 6 //calculamos de acuerdo a la fórmula
   result
 }
-integracion(a,b,f) //enviamos los parámetros necesarios
+integracion(a,b,f) //enviamos los parámetros necesarios y nos devuelve 0.8288488508162422
 
 def margenError(valorEsperado: Double,valorObtenido :Double): Double = Math.abs(valorEsperado-valorObtenido)
-margenError(0.828427, integracion(a,b,f)) //calculamos el margen de error
+margenError(0.828427, integracion(a,b,f)) //calculamos el margen de error y nos decuelve 4.2185081624213083E-4
 
 ```
 
@@ -254,10 +254,10 @@ def integracion(a: Double, b: Double, f: Double => Double): Double = {
   val result = (b - a) * (f(a) + 4 * f(h) + f(b)) / 6 //calculamos de acuerdo a la fórmula
   result
 }
-integracion(a,b,f) //enviamos los parámetros necesarios
+integracion(a,b,f) //enviamos los parámetros necesarios y nos devuelve  0.7833333333333333
 
 def margenError(valorEsperado: Double,valorObtenido :Double): Double = Math.abs(valorEsperado-valorObtenido)
-margenError(0.785398, integracion(a,b,f)) //calculamos el margen de error
+margenError(0.785398, integracion(a,b,f)) //calculamos el margen de error y nos devuelve 0.0020646666666667146
 
 ```
 
