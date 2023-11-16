@@ -220,7 +220,7 @@ margenError(1.71828, integracion(a,b,f)) //calculamos el margen de error y nos d
 *  **Ejercicio 6:**
 
 $$
-\int_{2}^{3} \frac{1}{\sqrt(x-1)} dx ≅ 0.828427$$
+\int_{2}^{3} \frac{1}{\sqrt{x-1}} dx ≅ 0.828427$$
 
 ```scala
 
