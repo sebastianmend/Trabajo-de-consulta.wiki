@@ -17,8 +17,11 @@ siguiente:
 2. Aproxima el valor de las siguientes integrales definidas usando la función
 integracion creada en el paso 1.
 
-
-![image](https://github.com/sebastianmend/Trabajo-de-consulta/assets/130588370/4972df0d-9e86-4c6e-9287-5ddefce7ffae)
+$$
+\int_{a}^{b} f(x) dx ≅ (b − a) \frac{(a) + 4f(x̄) + f(b)}{6}
+$$
 En donde:
 
-![image](https://github.com/sebastianmend/Trabajo-de-consulta/assets/130588370/a8ad6231-d70b-4e2b-b34e-2d59a4e6dbd9)
+$$ 
+x̄ = \frac{a + b}{2} 
+$$
