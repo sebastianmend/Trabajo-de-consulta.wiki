@@ -107,7 +107,53 @@ margenError(7.33, integracion(a,b,f))
 ***
 **Resolución de ejercicios:**
 
-* Ejercicio 1:
+*  **Ejercicio 1:**
+
+$$
+\int_{3}^{5} (-x^2+8x-12) dx ≅ 7.33
+$$
+
+```scala
+
+val b = 5 //Limites
+val a = 3
+def f(x: Double): Double = -x * x + 8 * x - 12 //Funcion a integrar
+def integracion(a: Double, b: Double, f: Double => Double): Double = {
+  val h = (a + b) / 2 //definimos h
+  val result = (b - a) * (f(a) + 4 * f(h) + f(b)) / 6 //calculamos de acuerdo a la fórmula
+  result
+}
+integracion(a,b,f) //enviamos los parámetros necesarios
+
+  def margenError(valorEsperado: Double,valorObtenido :Double): Double = Math.abs(valorEsperado-valorObtenido)
+  margenError(7.33, integracion(a,b,f)) //calculamos el margen de error
+
+```
+
+*  **Ejercicio 2:**
+
+$$
+\int_{0}^{2} 3x^2 dx ≅ 8
+$$
+
+```scala
+
+val b = 2 //Limites
+val a = 0
+def f(x: Double): Double = 3* math.pow(x,2) //Funcion a integrar
+def integracion(a: Double, b: Double, f: Double => Double): Double = {
+  val h = (a + b) / 2 //definimos h
+  val result = (b - a) * (f(a) + 4 * f(h) + f(b)) / 6 //calculamos de acuerdo a la fórmula
+  result
+}
+integracion(a,b,f) //enviamos los parámetros necesarios
+
+def margenError(valorEsperado: Double,valorObtenido :Double): Double = Math.abs(valorEsperado-valorObtenido)
+margenError(8, integracion(a,b,f)) //calculamos el margen de error
+```
+
+
+
 
 
 
