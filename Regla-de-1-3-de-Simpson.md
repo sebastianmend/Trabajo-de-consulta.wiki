@@ -2,7 +2,7 @@
 ***
  **La Regla de 1/3 de Simpson**
 
-La integración numérica desempeña un papel fundamental en la aproximación de áreas bajo curvas, lo que se una en muchos campos, especialmente en ingenierías, uno de los métodos de integración numérica se denomina como Simpson 1/3.
+La integración numérica desempeña un papel fundamental en la aproximación de áreas bajo curvas, lo que se usa en muchos campos, especialmente en ingenierías, uno de los métodos de integración numérica se denomina como Simpson 1/3.
 
 El método Simpson se utiliza para aproximar el valor de una integral definida, nos ayuda a calcular integrales definidas donde se conectan grupos sucesivos de tres puntos sobre la curva mediante parábolas de segundo grado. A las fórmulas que resultan de calcular la integral bajo estos polinomios se les llama Reglas de Simpson. Se utiliza la fórmula:
 
