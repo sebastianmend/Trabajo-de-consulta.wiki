@@ -262,9 +262,10 @@ margenError(0.785398, integracion(a,b,f)) //calculamos el margen de error y nos 
 ```
 
  **Bibliografía:**
-* http://www3.fi.mdp.edu.ar/metodos/apuntes/simpson.pdf
-* http://blog.espol.edu.ec/analisisnumerico/regla-de-simpson-1-3/
-* https://www.freecodecamp.org/espanol/news/la-regla-de-simpson-la-formula-y-como-funciona/#:~:text=La%20Regla%20de%201%2F3,cuadr%C3%A1tico%20es%20P(x)%20.&text=Como%20puedes%20ver%2C%20hay%20un,de%201%2F3%20de%20Simpson.
+* https://ferestrepoca.github.io/paradigmas-de-programacion/reactive/reactive_teoria/index.html
+* https://www.elladodelmal.com/2022/08/programacion-reactiva-frontend.html?m=1
+* https://decidesoluciones.es/programacion-reactivo-funcional-con-akka-y-scala-y-su-aplicacion-a-la-optimizacion-combinatoria/
+* https://www.manning.com/books/functional-programming-in-scala
 
 
 
